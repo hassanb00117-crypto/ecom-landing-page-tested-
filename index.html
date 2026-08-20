@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VELORA | Modern Essentials</title>
+    <meta
+      name="description"
+      content="VELORA premium fashion and lifestyle essentials for considered living."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ivory: '#f6f1ea',
+              stone: '#efe7df',
+              terracotta: '#b75f3b',
+              ink: '#171513',
+              mutedd: '#6c655f',
+              border: '#e3d9cf',
+              soft: '#f9f6f2'
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif']
+            },
+            boxShadow: {
+              card: '0 12px 32px rgba(20, 18, 17, 0.06)'
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        overflow-x: hidden;
+        background: #f6f1ea;
+      }
+
+      .text-balance {
+        text-wrap: balance;
+      }
+
+      .line-clamp-2 {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+    <div id="top"></div>
+
+    <div class="border-b border-border bg-[#141312] text-[11px] font-medium uppercase tracking-[0.22em] text-white/90">
+      <div class="mx-auto flex max-w-7xl items-center justify-center gap-3 px-4 py-2 text-center sm:px-6 lg:px-8">
+        <span>FREE SHIPPING ON ORDERS OVER $100</span>
+        <span class="hidden sm:inline">•</span>
+        <span>EASY 30-DAY RETURNS</span>
+      </div>
+    </div>
+
+    <header class="sticky top-0 z-40 border-b border-border/80 bg-[#f6f1ea]/95 backdrop-blur-sm">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3">
+          <a href="#top" class="text-2xl font-semibold tracking-[0.28em] text-ink" aria-label="VELORA home">VELORA</a>
+        </div>
+
+        <nav class="hidden items-center justify-center gap-8 text-sm font-medium text-ink/80 lg:flex">
+          <a href="#new" class="transition hover:text-ink">New In</a>
+          <a href="#women" class="transition hover:text-ink">Women</a>
+          <a href="#men" class="transition hover:text-ink">Men</a>
+          <a href="#accessories" class="transition hover:text-ink">Accessories</a>
+          <a href="#collections" class="transition hover:text-ink">Collections</a>
+          <a href="#sale" class="transition hover:text-ink">Sale</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button class="hidden rounded-full border border-border bg-white/50 p-2.5 text-ink transition hover:border-ink/30 hover:bg-white sm:inline-flex" type="button" aria-label="Search" data-open-search>
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="6"></circle>
+              <path d="M16 16L21 21"></path>
+            </svg>
+          </button>
+          <button class="hidden rounded-full border border-border bg-white/50 p-2.5 text-ink transition hover:border-ink/30 hover:bg-white sm:inline-flex" type="button" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 20.5s-7.5-4.35-9.5-8.7C1 9.82 2.8 6 6.7 6c2.02 0 3.34 1.06 4.1 2.1C11.56 7.06 12.88 6 14.9 6c3.9 0 5.7 3.82 4.2 5.8-2 4.35-9.5 8.7-9.5 8.7Z"></path>
+            </svg>
+          </button>
+          <button class="hidden rounded-full border border-border bg-white/50 p-2.5 text-ink transition hover:border-ink/30 hover:bg-white sm:inline-flex" type="button" aria-label="Account">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M5 19c1.7-2.7 4.3-4 7-4s5.3 1.3 7 4"></path>
+            </svg>
+          </button>
+          <button class="relative inline-flex items-center justify-center rounded-full border border-border bg-[#171513] p-2.5 text-white transition hover:bg-[#272321]" type="button" aria-label="Shopping bag">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M5 9h14l-1 10H6L5 9Z"></path>
+              <path d="M9 9V7a3 3 0 1 1 6 0v2"></path>
+            </svg>
+            <span data-cart-count class="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-terracotta px-1 text-[10px] font-semibold text-white">2</span>
+          </button>
+
+          <button id="menuToggle" class="inline-flex rounded-full border border-border bg-white/50 p-2.5 text-ink transition hover:border-ink/30 hover:bg-white lg:hidden" type="button" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 7h18M3 12h18M3 17h18"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobileMenu" class="fixed inset-y-0 right-0 z-50 hidden w-full max-w-sm translate-x-full border-l border-border bg-[#f6f1ea] p-6 shadow-2xl transition-transform duration-300 lg:hidden">
+      <div class="mb-8 flex items-center justify-between">
+        <span class="text-xl font-semibold tracking-[0.22em]">VELORA</span>
+        <button id="closeMenu" class="rounded-full border border-border bg-white p-2 text-ink" type="button" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="space-y-5 text-lg font-medium text-ink">
+        <a href="#new" class="mobile-nav-link block py-2">New In</a>
+        <a href="#women" class="mobile-nav-link block py-2">Women</a>
+        <a href="#men" class="mobile-nav-link block py-2">Men</a>
+        <a href="#accessories" class="mobile-nav-link block py-2">Accessories</a>
+        <a href="#collections" class="mobile-nav-link block py-2">Collections</a>
+        <a href="#sale" class="mobile-nav-link block py-2">Sale</a>
+        <a href="#" class="mobile-nav-link block py-2" data-open-search>Search</a>
+        <a href="#" class="mobile-nav-link block py-2">Wishlist</a>
+        <a href="#" class="mobile-nav-link block py-2">Account</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="mx-auto max-w-7xl px-4 pb-14 pt-10 sm:px-6 lg:px-8 lg:pb-20 lg:pt-16">
+        <div class="grid items-center gap-12 lg:grid-cols-[42%_58%]">
+          <div class="max-w-xl">
+            <p class="mb-6 text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">The Autumn Edit</p>
+            <h1 class="font-serif text-5xl leading-[0.9] text-ink sm:text-6xl lg:text-[5rem]">
+              EVERYDAY PIECES.<br />
+              ELEVATED.
+            </h1>
+            <p class="mt-6 max-w-lg text-base leading-7 text-[#5d5753] sm:text-lg">
+              Thoughtfully designed essentials, refined silhouettes and effortless layers made for the season ahead.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="#new" class="inline-flex items-center justify-center rounded-full bg-[#171513] px-6 py-3.5 text-sm font-medium text-white transition hover:bg-[#2a2624] focus:outline-none focus:ring-2 focus:ring-[#171513] focus:ring-offset-2 focus:ring-offset-ivory">
+                Shop New Arrivals
+              </a>
+              <a href="#collections" class="inline-flex items-center justify-center rounded-full border border-border bg-white/60 px-6 py-3.5 text-sm font-medium text-ink transition hover:border-[#171513]/30 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#171513] focus:ring-offset-2 focus:ring-offset-ivory">
+                Explore Collection
+              </a>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="absolute -left-8 top-10 hidden rounded-full bg-white/70 px-4 py-3 shadow-card backdrop-blur-sm sm:flex sm:flex-col md:-left-10">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#7a6d64]">New Season</span>
+              <span class="mt-1 text-lg font-semibold text-ink">24 Pieces</span>
+            </div>
+            <div class="overflow-hidden rounded-[2rem] border border-border bg-[#efe9e1]">
+              <img
+                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+                alt="Model wearing premium neutral-toned outfit"
+                class="h-[500px] w-full object-cover object-center sm:h-[620px]"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-y border-border bg-[#f3ece5]">
+        <div class="mx-auto max-w-7xl px-4 py-6 text-center sm:px-6 lg:px-8">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#786f69]">
+            Trusted by thousands of style-focused shoppers
+          </p>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-lg font-semibold tracking-[0.32em] text-[#201d1b]/70 sm:text-xl">
+            <span>NOVA</span>
+            <span>MONO</span>
+            <span>ARC</span>
+            <span>FORM</span>
+            <span>ATELIER</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="women" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div class="mb-8 flex flex-col gap-3 text-center sm:text-left md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">Shop by category</p>
+            <h2 class="mt-3 font-serif text-4xl text-ink sm:text-5xl">Shop by Category</h2>
+          </div>
+          <p class="text-sm text-[#5d5753] sm:text-base">Find your next favorite piece.</p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="group relative overflow-hidden rounded-[1.6rem] border border-border bg-[#e7e0d7]">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+              alt="Women category"
+              class="h-80 w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#120f0d]/60 via-[#120f0d]/15 to-transparent opacity-80"></div>
+            <div class="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-white">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] text-white/80">Women</p>
+                <h3 class="mt-2 text-2xl font-medium">Women</h3>
+              </div>
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/10 text-xl transition group-hover:translate-x-1">→</span>
+            </div>
+          </article>
+
+          <article class="group relative overflow-hidden rounded-[1.6rem] border border-border bg-[#e7e0d7]">
+            <img
+              src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"
+              alt="Men category"
+              class="h-80 w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#120f0d]/60 via-[#120f0d]/15 to-transparent opacity-80"></div>
+            <div class="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-white">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] text-white/80">Wardrobe</p>
+                <h3 class="mt-2 text-2xl font-medium">Men</h3>
+              </div>
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/10 text-xl transition group-hover:translate-x-1">→</span>
+            </div>
+          </article>
+
+          <article class="group relative overflow-hidden rounded-[1.6rem] border border-border bg-[#e7e0d7]">
+            <img
+              src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+              alt="Accessories category"
+              class="h-80 w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#120f0d]/60 via-[#120f0d]/15 to-transparent opacity-80"></div>
+            <div class="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-white">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] text-white/80">Details</p>
+                <h3 class="mt-2 text-2xl font-medium">Accessories</h3>
+              </div>
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/10 text-xl transition group-hover:translate-x-1">→</span>
+            </div>
+          </article>
+
+          <article class="group relative overflow-hidden rounded-[1.6rem] border border-border bg-[#e7e0d7]">
+            <img
+              src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+              alt="New season category"
+              class="h-80 w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#120f0d]/60 via-[#120f0d]/15 to-transparent opacity-80"></div>
+            <div class="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-white">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] text-white/80">Fresh</p>
+                <h3 class="mt-2 text-2xl font-medium">New Season</h3>
+              </div>
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/10 text-xl transition group-hover:translate-x-1">→</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="men" class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8 lg:py-12">
+        <div class="mb-8 flex flex-col gap-3 text-center sm:text-left md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">Trending now</p>
+            <h2 class="mt-3 font-serif text-4xl text-ink sm:text-5xl">Trending Now</h2>
+          </div>
+          <p class="text-sm text-[#5d5753] sm:text-base">Pieces everyone is talking about.</p>
+        </div>
+
+        <div id="trendProducts" class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4"></div>
+      </section>
+
+      <section id="collections" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div class="grid overflow-hidden border border-border bg-[#ede5df] lg:grid-cols-[1.16fr_0.84fr]">
+          <div class="relative h-[420px] sm:h-[520px]">
+            <img
+              src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+              alt="Editorial styling collection"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-col justify-center bg-[#f2ece6] px-6 py-10 sm:px-10 lg:px-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">The Art of Layering</p>
+            <h2 class="mt-4 font-serif text-4xl leading-none text-ink sm:text-5xl">Build a wardrobe that works harder.</h2>
+            <p class="mt-5 max-w-md text-base leading-7 text-[#5d5753]">
+              From lightweight essentials to statement outerwear, discover pieces designed to move effortlessly through every season.
+            </p>
+            <a href="#sale" class="mt-8 inline-flex w-fit items-center rounded-full bg-[#171513] px-6 py-3.5 text-sm font-medium text-white transition hover:bg-[#2a2624] focus:outline-none focus:ring-2 focus:ring-[#171513] focus:ring-offset-2 focus:ring-offset-ivory">
+              Explore The Edit
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="accessories" class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8 lg:py-10">
+        <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">Fresh arrivals</p>
+            <h2 class="mt-3 font-serif text-4xl text-ink sm:text-5xl">New Arrivals</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button class="arrival-filter active rounded-full border border-[#171513]/10 bg-[#171513] px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-white" data-filter="ALL">All</button>
+            <button class="arrival-filter rounded-full border border-border bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink" data-filter="Women">Women</button>
+            <button class="arrival-filter rounded-full border border-border bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink" data-filter="Men">Men</button>
+            <button class="arrival-filter rounded-full border border-border bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink" data-filter="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div id="newArrivalProducts" class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4"></div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="border border-border bg-[#f7f1eb] p-6">
+            <div class="mb-4 inline-flex rounded-full border border-border bg-white p-3 text-ink">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 10h18M7 15h3M14 15h3M5 9V6.5A1.5 1.5 0 0 1 6.5 5h11A1.5 1.5 0 0 1 19 6.5V9"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Free Shipping</h3>
+            <p class="mt-2 text-sm leading-6 text-[#5d5753]">On orders over $100</p>
+          </article>
+
+          <article class="border border-border bg-[#f7f1eb] p-6">
+            <div class="mb-4 inline-flex rounded-full border border-border bg-white p-3 text-ink">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 7V5.8A2.8 2.8 0 0 1 10.8 3h2.4A2.8 2.8 0 0 1 16 5.8V7"></path>
+                <path d="M5 8h14v11H5z"></path>
+                <path d="M12 13.5v3"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Easy Returns</h3>
+            <p class="mt-2 text-sm leading-6 text-[#5d5753]">30-day hassle-free returns</p>
+          </article>
+
+          <article class="border border-border bg-[#f7f1eb] p-6">
+            <div class="mb-4 inline-flex rounded-full border border-border bg-white p-3 text-ink">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+                <path d="M3 10h18"></path>
+                <path d="M7 15h3"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Secure Payment</h3>
+            <p class="mt-2 text-sm leading-6 text-[#5d5753]">Safe and protected checkout</p>
+          </article>
+
+          <article class="border border-border bg-[#f7f1eb] p-6">
+            <div class="mb-4 inline-flex rounded-full border border-border bg-white p-3 text-ink">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17Z"></path>
+                <path d="M12 8v4l2.5 2.5"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Customer Support</h3>
+            <p class="mt-2 text-sm leading-6 text-[#5d5753]">We’re here 24/7</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8 lg:py-12">
+        <div class="mb-8 text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#7a6d64]">Loved by our community</p>
+          <h2 class="mt-3 font-serif text-4xl text-ink sm:text-5xl">Loved by Our Community</h2>
+        </div>
+
+        <div class="grid gap-5 lg:grid-cols-3">
+          <article class="border border-border bg-white/60 p-6 sm:p-8">
+            <div class="text-base tracking-[0.34em] text-terracotta">★★★★★</div>
+            <p class="mt-5 text-lg leading-8 text-[#2a2624]">“Beautiful quality and even better in person. The fit is exactly what I wanted.”</p>
+            <p class="mt-6 text-sm font-medium uppercase tracking-[0.2em] text-[#7a6d64]">— Sarah M.</p>
+          </article>
+
+          <article class="border border-border bg-white/60 p-6 sm:p-8">
+            <div class="text-base tracking-[0.34em] text-terracotta">★★★★★</div>
+            <p class="mt-5 text-lg leading-8 text-[#2a2624]">“Everything feels premium, from the packaging to the clothes.”</p>
+            <p class="mt-6 text-sm font-medium uppercase tracking-[0.2em] text-[#7a6d64]">— Olivia R.</p>
+          </article>
+
+          <article class="border border-border bg-white/60 p-6 sm:p-8">
+            <div class="text-base tracking-[0.34em] text-terracotta">★★★★★</div>
+            <p class="mt-5 text-lg leading-8 text-[#2a2624]">“Fast delivery and incredibly thoughtful design.”</p>
+            <p class="mt-6 text-sm font-medium uppercase tracking-[0.2em] text-[#7a6d64]">— Daniel K.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sale" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div class="border border-border bg-[#171513] px-6 py-10 text-white sm:px-10 lg:px-12">
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold uppercase tracking-[0.28em] text-white/70">Your welcome offer</p>
+              <h2 class="mt-3 font-serif text-4xl text-white sm:text-5xl">Get 10% Off Your First Order</h2>
+              <p class="mt-4 text-base leading-7 text-white/75">
+                Sign up for early access to new drops, exclusive edits and private offers.
+              </p>
+            </div>
+
+            <form id="newsletterForm" class="w-full max-w-xl" novalidate>
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <div class="flex flex-col gap-3 sm:flex-row">
+                <input
+                  id="newsletterEmail"
+                  name="email"
+                  type="email"
+                  placeholder="Your email address"
+                  class="w-full rounded-full border border-white/20 bg-white/5 px-5 py-3.5 text-sm text-white placeholder:text-white/45 focus:border-white/70 focus:outline-none focus:ring-2 focus:ring-white/50"
+                  aria-label="Email address"
+                />
+                <button type="submit" class="rounded-full bg-[#c96e48] px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.14em] text-white transition hover:bg-[#d67e56] focus:outline-none focus:ring-2 focus:ring-[#d67e56] focus:ring-offset-2 focus:ring-offset-[#171513]">
+                  Get My 10%
+                </button>
+              </div>
+              <p id="newsletterMessage" class="mt-3 min-h-[20px] text-sm" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-border bg-[#f4efe9]">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="grid gap-10 md:grid-cols-2 xl:grid-cols-6">
+          <div class="xl:col-span-2">
+            <div class="text-2xl font-semibold tracking-[0.26em] text-ink">VELORA</div>
+            <p class="mt-4 max-w-xs text-sm leading-7 text-[#5d5753]">Modern essentials for considered living.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a6d64]">Shop</h3>
+            <ul class="mt-4 space-y-3 text-sm text-[#47413d]">
+              <li><a href="#new" class="transition hover:text-ink">New In</a></li>
+              <li><a href="#women" class="transition hover:text-ink">Women</a></li>
+              <li><a href="#men" class="transition hover:text-ink">Men</a></li>
+              <li><a href="#accessories" class="transition hover:text-ink">Accessories</a></li>
+              <li><a href="#sale" class="transition hover:text-ink">Sale</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a6d64]">Help</h3>
+            <ul class="mt-4 space-y-3 text-sm text-[#47413d]">
+              <li><a href="#" class="transition hover:text-ink">Contact Us</a></li>
+              <li><a href="#" class="transition hover:text-ink">Shipping</a></li>
+              <li><a href="#" class="transition hover:text-ink">Returns</a></li>
+              <li><a href="#" class="transition hover:text-ink">FAQ</a></li>
+              <li><a href="#" class="transition hover:text-ink">Size Guide</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a6d64]">About</h3>
+            <ul class="mt-4 space-y-3 text-sm text-[#47413d]">
+              <li><a href="#" class="transition hover:text-ink">Our Story</a></li>
+              <li><a href="#" class="transition hover:text-ink">Journal</a></li>
+              <li><a href="#" class="transition hover:text-ink">Careers</a></li>
+              <li><a href="#" class="transition hover:text-ink">Sustainability</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a6d64]">Legal</h3>
+            <ul class="mt-4 space-y-3 text-sm text-[#47413d]">
+              <li><a href="#" class="transition hover:text-ink">Privacy Policy</a></li>
+              <li><a href="#" class="transition hover:text-ink">Terms</a></li>
+              <li><a href="#" class="transition hover:text-ink">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col gap-6 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex flex-wrap gap-4 text-sm text-[#47413d]">
+            <a href="#" class="transition hover:text-ink">Instagram</a>
+            <a href="#" class="transition hover:text-ink">Facebook</a>
+            <a href="#" class="transition hover:text-ink">Pinterest</a>
+            <a href="#" class="transition hover:text-ink">TikTok</a>
+          </div>
+          <p class="text-sm text-[#5d5753]">© 2026 VELORA. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="searchModal" class="fixed inset-0 z-[60] hidden bg-[#171513]/35 backdrop-blur-[2px]">
+      <div class="mx-auto mt-20 w-[min(92vw,640px)] rounded-[1.75rem] border border-border bg-[#f7f1eb] p-4 shadow-card sm:p-6">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="rounded-full border border-border bg-white p-2 text-ink">
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="6"></circle>
+                <path d="M16 16L21 21"></path>
+              </svg>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-[0.20em] text-[#7a6d64]">Search collection</span>
+          </div>
+          <button id="closeSearch" class="rounded-full border border-border bg-white p-2 text-ink" type="button" aria-label="Close search">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 6l12 12M18 6L6 18"></path>
+            </svg>
+          </button>
+        </div>
+        <label for="searchInput" class="sr-only">Search products</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search product names"
+          class="w-full rounded-full border border-border bg-white px-4 py-3 text-base text-ink placeholder:text-[#7a6d64] focus:border-[#1d1b1a] focus:outline-none focus:ring-2 focus:ring-[#171513]/20"
+        />
+        <div id="searchResults" class="mt-5 space-y-2"></div>
+      </div>
+    </div>
+
+    <button id="backToTop" type="button" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-[#171513] p-3 text-white shadow-xl transition hover:bg-[#2a2624] focus:outline-none focus:ring-2 focus:ring-[#171513] focus:ring-offset-2 focus:ring-offset-ivory" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M12 18V6M7 11l5-5 5 5"></path>
+      </svg>
+    </button>
+
+    <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-[80] hidden -translate-x-1/2 rounded-full bg-[#171513] px-5 py-3 text-sm font-medium text-white shadow-lg" aria-live="polite"></div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
